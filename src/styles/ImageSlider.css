@@ -1,0 +1,32 @@
+/* arrows */
+.slick-prev:before,
+.slick-next:before {
+  color: black !important;   /* arrow ka color */
+  font-size: 28px !important;
+}
+
+/* dots */
+.slick-dots li button:before {
+  font-size: 12px !important;
+  color: rgb(236, 15, 15) !important;
+}
+.slick-dots li.slick-active button:before {
+  color: blue !important;   /* active dot */
+}
+
+/* arrows */
+/* .slick-prev:before,
+.slick-next:before {
+  color: black !important;
+  font-size: 28px !important;
+  z-index: 50;
+} */
+
+/* dots */
+/* .slick-dots li button:before {
+  font-size: 12px !important;
+  color: red !important;
+}
+.slick-dots li.slick-active button:before {
+  color: blue !important;
+} */
